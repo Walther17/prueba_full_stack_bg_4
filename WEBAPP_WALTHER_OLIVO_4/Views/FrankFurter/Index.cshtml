@@ -1,0 +1,66 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<div class="container">
+
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        New convert
+    </button>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">New</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Amount</label>
+                            <input type="text" class="form-control" id="amount" aria-describedby="emailHelp" placeholder="Enter amount">
+                            <small id="emailHelp" class="form-text text-muted">The amount is mandatory.</small>
+                        </div>
+                        <div class="form-group">
+                        <label for="exampleInputEmail1">From</label>
+                        <select id="fromConvert" class="form-select" aria-label="Default select example">
+                            <option selected>Open this select menu</option>
+                                <option value="USD">Dolares</option>
+                                <option value="EUR">Euros</option>
+                        </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">To</label>
+                            <select id="ToConvert" class="form-select" aria-label="Default select example">
+                                <option selected>Open this select menu</option>
+                                <option value="USD">Dolares</option>
+                                <option value="EUR">Euros</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button id="saveConvert" type="button" class="btn btn-primary" >Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <table id="tableUsers" class="table border-2">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Result</th>
+                <th>Tasa Usada</th>
+                <th>Fecha de la conversión</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+<script src="~/js/frankfurter.js"></script>
