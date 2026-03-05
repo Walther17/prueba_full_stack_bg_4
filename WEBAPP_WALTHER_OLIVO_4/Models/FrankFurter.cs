@@ -2,7 +2,8 @@
 {
     public class FrankFurterConvert
     {
-        public string Amount { get; set; }
+        public long Id { get; set; }
+        public decimal Amount { get; set; }
         public string Base { get; set; }
         public string Date {  get; set; }
         public Dictionary<string, decimal> rates { get; set; }

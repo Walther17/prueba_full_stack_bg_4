@@ -5,10 +5,15 @@
 }
 <div class="container">
 
-    <!-- Button trigger modal -->
-    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
-        New convert
-    </button>
+    <div>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            New convert
+        </button>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-info">
+            History
+        </button>
+    </div>
 
     <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog">
@@ -18,10 +23,10 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <form>
+                    <form id="miFormulario">
                         <div class="form-group">
                             <label for="exampleInputEmail1">Amount</label>
-                            <input type="text" class="form-control" id="amount" aria-describedby="emailHelp" placeholder="Enter amount">
+                            <input type="number" class="form-control" id="amount" aria-describedby="emailHelp" placeholder="Enter amount">
                             <small id="emailHelp" class="form-text text-muted">The amount is mandatory.</small>
                         </div>
                         <div class="form-group">
@@ -30,6 +35,9 @@
                             <option selected>Open this select menu</option>
                                 <option value="USD">Dolares</option>
                                 <option value="EUR">Euros</option>
+                                <option value="MXN">Peso Mexicano</option>
+                                <option value="CHF">Yen Japonés</option>
+                                <option value="JPY">Franco suizo</option>
                         </select>
                         </div>
                         <div class="form-group">
@@ -38,6 +46,9 @@
                                 <option selected>Open this select menu</option>
                                 <option value="USD">Dolares</option>
                                 <option value="EUR">Euros</option>
+                                <option value="MXN">Peso Mexicano</option>
+                                <option value="CHF">Yen Japonés</option>
+                                <option value="JPY">Franco suizo</option>
                             </select>
                         </div>
                     </form>
@@ -49,6 +60,7 @@
             </div>
         </div>
     </div>
+
 
     <table id="tableUsers" class="table border-2">
         <thead>
